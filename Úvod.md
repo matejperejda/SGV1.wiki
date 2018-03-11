@@ -1,4 +1,4 @@
-![](./img/unity_logo.png)
+![](https://i.imgur.com/h0t2BLC.png)
 
 **Unity 3D:**
 * multiplatformový herný engine vyvinutý spoločnosťou Unity Technologies
