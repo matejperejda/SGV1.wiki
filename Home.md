@@ -1,1 +1,1 @@
-Welcome to the SGV1- wiki!
+![](https://i.imgur.com/h0t2BLC.png)
