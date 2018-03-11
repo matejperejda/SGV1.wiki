@@ -1,5 +1,6 @@
-**Unity 3D:**
+![](./img/unity_logo.png)
 
+**Unity 3D:**
 * multiplatformový herný engine vyvinutý spoločnosťou Unity Technologies
 * vývoj hier pre PC, konzoly, mobily a web 
 * možnosti vývoja pre 2D aj 3D hry ľubovoľného žánru a zamerania
