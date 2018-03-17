@@ -1,6 +1,6 @@
 ### **SGV1 - Seminár z počítačovej grafiky a videnia**
 
-**`19.3.2018 - od 12:20`** *(inštalácia, rozhranie, základné assety, ...)*
+**`19.3.2018 - od 12:20`** *(inštalácia, rozhranie, základy, ...)*
 
 **`26.3.2018 - od 12:20`** _(pripravuje sa)_
 
